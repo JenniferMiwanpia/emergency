@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/form.css">
+
+  <link rel="icon" type="image/png" href="img/fav.png">
+  <title>Emergency Site – Indberet</title>
+</head>
+
+<body id="register">
+
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html">LOGO-TYPE</a>
+      </div>
+
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Nærkontakt</a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+
+      <button class="burger" aria-label="Menu">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <h1>INDBERET</h1>
+
+    <!-- FORM SECTION -->
+    <section id="form-section">
+      <article id="form-info">
+        <h2>Registrering – Zombie Beredskab</h2>
+        <p>Indtast dine oplysninger, så beredskabet kan lokalisere dig under udbruddet.</p>
+      </article>
+
+      <form id="zombieForm">
+
+        <label for="fullname">Fulde navn</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Skriv dit navn" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="din@mail.dk" required>
+
+        <label for="zipcode">Postnummer</label>
+        <input type="text" id="zipcode" name="zipcode" placeholder="0000">
+
+        <label for="city">By</label>
+        <input type="text" id="city" name="city" placeholder="Skriv din by" required>
+
+        <label for="phone">Telefonnummer</label>
+        <input type="tel" id="phone" name="phone" placeholder="12 34 56 78">
+
+        <label for="status">Din status</label>
+        <select id="status" name="status">
+          <option value="safe">I sikkerhed</option>
+          <option value="evacuating">På vej til evakuering</option>
+          <option value="missing">Savnet</option>
+          <option value="infected">Muligvis inficeret</option>
+        </select>
+
+        <label for="message">Besked til beredskabet</label>
+        <textarea id="message" name="message" rows="4" placeholder="Skriv en kort besked..."></textarea>
+
+        <button type="submit">Registrér</button>
+      </form>
+
+      <p id="successMessage" class="hidden">
+        🧟‍♂️ Du er nu registreret i Zombie‑Beredskabet!
+      </p>
+    </section>
+
+    <!-- SUMMARY SECTION -->
+    <section id="form-summary">
+      <h2>Summary</h2>
+      <article>
+        <p class="placeholder">Opsummering</p>
+      </article>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <nav>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/form.js"></script>
+
+</body>
+
+</html>

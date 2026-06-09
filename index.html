@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+
+  <link rel="icon" type="image/png" href="img/fav.png">
+  <title>Emergency Site – Forside</title>
+</head>
+
+<body id="frontpage">
+
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html">LOGO-TYPE</a>
+      </div>
+
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Nærkontakt</a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+
+      <button class="burger" aria-label="Menu">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- ⭐ ALERT-BILLEDE INDSAT HER ⭐ -->
+    <section class="outbreak-banner">
+
+    </section><img class="outbreak-img" src="img/udbrud.png.png" alt="Zombieudbrud i Danmark – Officiel advarsel">
+
+
+    <section class="zombie-form">
+      <h2>Registrer dig til zombie-beredskabet</h2>
+
+      <form action="#" method="post">
+
+        <label for="name">Dit navn</label>
+        <input type="text" id="name" name="name" placeholder="Skriv dit navn" required>
+
+        <label for="location">Hvor befinder du dig?</label>
+        <input type="text" id="location" name="location" placeholder="By / område" required>
+
+        <fieldset>
+          <legend>Din zombie-status</legend>
+
+          <label>
+            <input type="radio" name="status" value="survivor" checked>
+            Overlevende
+          </label>
+
+          <label>
+            <input type="radio" name="status" value="bitten">
+            Bidt
+          </label>
+
+          <label>
+            <input type="radio" name="status" value="zombie">
+            Allerede zombie
+          </label>
+        </fieldset>
+
+        <label for="danger-level">Trusselsniveau i dit område</label>
+        <select id="danger-level" name="danger-level">
+          <option value="low">Lav</option>
+          <option value="medium">Middel</option>
+          <option value="high">Høj</option>
+        </select>
+
+        <label for="message">Besked til basen</label>
+        <textarea id="message" name="message" rows="4" placeholder="Fx: Vi er fanget i supermarkedet..."></textarea>
+
+        <button type="submit">Send rapport</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <nav>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="burger.js"></script>
+  <script src="main.js"></script>
+
+</body>
+
+</html>
